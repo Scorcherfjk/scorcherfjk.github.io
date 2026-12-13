@@ -78,10 +78,12 @@ export const SKILLS = {
     "DynamoDB",
     "Aurora",
     "Couchbase",
+    "ElasticSearch"
   ],
   aiMl: [
     "LangChain",
     "LangGraph",
+    "RAG",
     "MCP Python SDK",
     "scikit-learn",
     "NLTK",
@@ -100,6 +102,7 @@ export const SKILLS = {
     "RabbitMQ",
     "CloudWatch",
     "AWS IoT",
+    "Docker",
   ],
   engineering: [
     "Microservices",
