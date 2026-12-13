@@ -132,5 +132,15 @@
     "pdf": "/courses/udemy-certificate-docker.pdf",
     "skills": ["Docker", "Containers", "DevOps"],
     "date": "2026-04"
+  },
+  {
+    "id": "sales-training-practical-sales-techniques",
+    "title": "Sales Training: Practical Sales Techniques",
+    "provider": "Udemy",
+    "type": "Course",
+    "date": "2026-12",
+    "pdf": "/courses/udemy-sales-training.pdf",
+    "category": "Soft Skills",
+    "skills": ["Sales", "Relationships", "Listening", "Objection Handling"]
   }
 ]

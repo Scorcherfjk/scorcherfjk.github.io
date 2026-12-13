@@ -8,6 +8,7 @@ export const courseSchema = z.object({
   credentialUrl: z.url().optional(),
   pdf: z.string().optional(),
   skills: z.array(z.string()).optional(),
+  category: z.string().optional(),
 });
 
 export type Course = z.infer<typeof courseSchema>;

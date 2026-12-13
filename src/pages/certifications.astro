@@ -22,6 +22,10 @@ const courses = (await getCollection("courses")).sort((a, b) => {
   if (typeDiff !== 0) return typeDiff;
   return (b.data.date ?? "").localeCompare(a.data.date ?? "");
 });
+
+const softSkills = courses.filter(
+  (course) => course.data.category === "Soft Skills"
+);
 ---
 
 <MainLayout
@@ -67,6 +71,24 @@ const courses = (await getCollection("courses")).sort((a, b) => {
       <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {
           courses.map((course) => (
+            <CourseCard course={course} />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-border bg-surface">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <SectionHeading
+        eyebrow="Learning"
+        title="Soft Skills"
+        description="Soft skills courses I've completed to stay sharp — in sales, negotiation, and assertive communication."
+      />
+
+      <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {
+          softSkills.map((course) => (
             <CourseCard course={course} />
           ))
         }
