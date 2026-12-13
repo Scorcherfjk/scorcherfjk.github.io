@@ -12,6 +12,7 @@
       "Ran click-to-call (C2C) design reviews with Telefónica, validated the designs presented by the client, applied the updates and deployed them through FTP.",
       "Loaded C2C experiences dynamically through Google Tag Manager and coordinated deployment windows and publication times directly with the client.",
       "Delivered directly to production at a cadence of roughly one to two new C2C experiences per week.",
+      "Proposed and executed the migration from GitLab to Azure DevOps, configuring all CI/CD pipelines to automate deployments to the client's FTP servers.",
       "Trained machine learning models for recommendation systems and forecasting, building the pipelines in Python and R.",
       "Packaged those models as inference services on Cloud Run behind REST APIs, so web clients could consume predictions directly.",
       "Implemented Google Tag Manager tagging across web properties and a native Swift mobile application, standardizing analytics instrumentation and event collection.",
