@@ -110,3 +110,14 @@ export const SKILLS = {
     "Docker",
   ],
 } as const;
+
+export const SOFT_SKILLS = [
+  "Sales",
+  "Negotiation",
+  "Assertive Communication",
+  "Leadership",
+  "Stakeholder Management",
+  "Mentoring & Teaching",
+  "Public Speaking",
+  "Cross-functional Collaboration",
+] as const;
