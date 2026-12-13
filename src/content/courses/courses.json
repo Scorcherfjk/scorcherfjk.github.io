@@ -17,58 +17,78 @@
     ]
   },
   {
+    "id": "anthropic-ai-fluency-framework-fondations",
+    "title": "AI Fluency: Framework and foundations",
+    "provider": "Anthropic",
+    "type": "Course",
+    "credentialUrl": "https://academy.claude.com/verify/976d5186adf1dc25cdff95b065f4748e",
+    "pdf": "/courses/certificate-ai-fluency-framework-foundations.pdf",
+    "skills": ["Delegation", "Description", "Discernment", "Diligence"],
+    "date": "2026-08"
+  },
+  {
     "id": "anthropic-claude-101",
     "title": "Claude 101",
     "provider": "Anthropic",
     "type": "Course",
-    "credentialUrl": "https://verify.skilljar.com/c/cry2redjiamh",
+    "credentialUrl": "https://academy.claude.com/verify/61c35afe92388f8071a07ee86d6cb0fa",
     "pdf": "/courses/certificate-claude-101.pdf",
-    "skills": ["Claude", "LLM Fundamentals", "Prompting"]
+    "skills": ["Claude", "LLM Fundamentals", "Prompting"],
+    "date": "2026-04"
   },
   {
     "id": "anthropic-claude-code-in-action",
     "title": "Claude Code in Action",
     "provider": "Anthropic",
     "type": "Course",
-    "credentialUrl": "https://verify.skilljar.com/c/eyybvw35ye2t",
+    "credentialUrl": "https://academy.claude.com/verify/27d5f431bb0ce567747119ce8d3215a1",
     "pdf": "/courses/certificate-claude-code-in-action.pdf",
-    "skills": ["Claude Code", "Agentic Coding", "CLI"]
+    "skills": ["Claude Code", "Agentic Coding", "CLI"],
+    "date": "2026-05"
   },
   {
     "id": "anthropic-introduction-to-mcp",
     "title": "Introduction to Model Context Protocol",
     "provider": "Anthropic",
     "type": "Course",
-    "credentialUrl": "https://verify.skilljar.com/c/g54uhhr7fb6a",
+    "credentialUrl": "https://academy.claude.com/verify/dfd2da148cf82c952dbc39b633aafda8",
     "pdf": "/courses/certificate-introduction-to-mcp.pdf",
-    "skills": ["Model Context Protocol", "Context Engineering", "LLM Integration"]
+    "skills": [
+      "Model Context Protocol",
+      "Context Engineering",
+      "LLM Integration"
+    ],
+    "date": "2026-05"
   },
   {
     "id": "anthropic-introduction-to-agent-skills",
     "title": "Introduction to Agent Skills",
     "provider": "Anthropic",
     "type": "Course",
-    "credentialUrl": "https://verify.skilljar.com/c/mifypwjdat32",
+    "credentialUrl": "https://academy.claude.com/verify/181911285e54872516e18461b4a7c4cd",
     "pdf": "/courses/certificate-introduction-to-agent-skills.pdf",
-    "skills": ["Agent Skills", "Claude", "Tool Use"]
+    "skills": ["Agent Skills", "Claude", "Tool Use"],
+    "date": "2026-05"
   },
   {
     "id": "anthropic-introduction-to-subagents",
     "title": "Introduction to Subagents",
     "provider": "Anthropic",
     "type": "Course",
-    "credentialUrl": "https://verify.skilljar.com/c/ux6kiz22a6mr",
+    "credentialUrl": "https://academy.claude.com/verify/ab8b80c7c3bdad6c6639ab32f2005f52",
     "pdf": "/courses/certificate-introduction-to-subagents.pdf",
-    "skills": ["Subagents", "Multi-Agent Systems", "Orchestration"]
+    "skills": ["Subagents", "Multi-Agent Systems", "Orchestration"],
+    "date": "2026-05"
   },
   {
     "id": "anthropic-ai-capabilities-and-limitations",
     "title": "AI Capabilities and Limitations",
     "provider": "Anthropic",
     "type": "Course",
-    "credentialUrl": "https://verify.skilljar.com/c/2qx6v2rps4hi",
+    "credentialUrl": "https://academy.claude.com/verify/0f45544b9c5d4da9a1b1c9f7c900c599",
     "pdf": "/courses/certificate-ai-capabilities-and-limitations.pdf",
-    "skills": ["AI Safety", "Model Limits", "Responsible AI"]
+    "skills": ["AI Safety", "Model Limits", "Responsible AI"],
+    "date": "2026-05"
   },
   {
     "id": "udemy-modern-redis-unleashed",
