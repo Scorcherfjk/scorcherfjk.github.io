@@ -39,7 +39,12 @@
     "startDate": "2022-05",
     "endDate": null,
     "current": true,
-    "summary": "Senior engineer delivering enterprise solutions end to end across fintech, entertainment, analytics and construction tech — from React interfaces to NestJS services on AWS — driving architectural decisions, mentoring engineers and shipping reliable, production-grade systems.",
+    "summary": "Senior engineer working directly with clients across construction tech, entertainment and digital banking — translating requirements into architecture, then delivering React and NestJS systems on AWS through to production.",
+    "highlights": [
+      "Worked directly with client stakeholders across three engagements, translating business requirements into technical designs and delivery plans.",
+      "Presented technical proposals and architecture trade-offs to client teams, aligning implementation decisions with their operational constraints.",
+      "Adapted quickly across construction tech, entertainment and digital banking, ramping up on each client's domain, stack and delivery model."
+    ],
     "clients": [
       {
         "name": "Command Alkon",
@@ -132,11 +137,12 @@
     "summary": "Migrated a monolithic chatbot platform to a cloud-native microservices architecture, designing the data model and event-driven pipelines while extending chatbot capabilities on IBM Watson and IBM Cloud.",
     "highlights": [
       "Developed and extended IBM Watson chatbot solutions, configuring conversational flows on IBM Cloud.",
+      "Worked with business and support teams to define chatbot flows and human-handoff rules.",
       "Migrated a monolithic chatbot platform to a cloud-native microservices architecture using NestJS and TypeScript.",
       "Designed database schemas and implemented persistence with PostgreSQL, TypeORM, migrations, and MongoDB for unstructured data.",
       "Implemented Kafka for inter-service event-driven communication and RabbitMQ for routing chatbot users to human support agents.",
       "Implemented Redis-based idempotency controls for Kafka message processing to prevent duplicate processing across distributed services.",
-      "Rebuilt a web dashboard using React to present statistical analysis and forecasting data, improving data visualization and the accessibility of analytical insights.",
+      "Rebuilt the analytics dashboard in React with the business users who relied on it, turning statistical analysis and forecasting data into a tool for daily decisions.",
       "Deployed and managed services across IBM Cloud, Azure, and GCP, using Docker."
     ],
     "stack": [
@@ -159,7 +165,7 @@
     "startDate": "2018-08",
     "endDate": "2019-09",
     "current": false,
-    "summary": "Instructor in Postgraduate and Undergraduate Degree Programs, teaching Python, Pentaho and Power BI.",
+    "summary": "Taught Python, Pentaho and Power BI to postgraduate and undergraduate professionals, adapting technical content to different audience levels.",
     "highlights": [
       "Instructor in Postgraduate Specialization Program and Undergraduate Degree Program.",
       "Taught Python, PENTAHO and PowerBI with applied techniques and dynamics for the Postgraduate Specialization Program at the University of Piura.",
@@ -205,6 +211,7 @@
     "current": false,
     "summary": "Developed ETL processes and machine learning algorithms, presenting insights through interactive dashboards.",
     "highlights": [
+      "Translated business questions into ETL pipelines, models and dashboards for client teams, working with stakeholders to define the metrics that mattered.",
       "Developed ETL processes using Python, R and PENTAHO.",
       "Developed machine learning algorithms.",
       "Analyzed and explored data, presenting results through dashboards (JavaScript and PowerBI) for decision making.",
@@ -251,6 +258,7 @@
     "current": false,
     "summary": "Agile development of business applications with BMC Remedy ITSM and scheduling with BMC Control-M.",
     "highlights": [
+      "Gathered requirements from business users and configured BMC Remedy workflows accordingly.",
       "Developed business applications with BMC Remedy ITSM using agile methodologies.",
       "Scheduled operating system tasks with BMC Control-M.",
       "Provided support, installation and handling of these tools."

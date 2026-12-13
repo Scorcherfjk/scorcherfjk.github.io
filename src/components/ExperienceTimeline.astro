@@ -52,6 +52,21 @@ const sorted = [...entries].sort((a, b) =>
           }
 
           {
+            entry.data.highlights && (
+              <ul class="mt-4 list-none space-y-2.5">
+                {entry.data.highlights.map((highlight) => (
+                  <li
+                    class="flex gap-3 text-sm leading-relaxed text-primary/80"
+                  >
+                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
+                    {highlight}
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+
+          {
             entry.data.clients && (
               <div class="mt-6 space-y-6">
                 {entry.data.clients.map((client) => (
@@ -88,22 +103,6 @@ const sorted = [...entries].sort((a, b) =>
                 ))}
               </div>
             )
-          }
-
-          {
-            !entry.data.clients &&
-              entry.data.highlights && (
-                <ul class="mt-4 list-none space-y-2.5">
-                  {entry.data.highlights.map((highlight) => (
-                    <li
-                      class="flex gap-3 text-sm leading-relaxed text-primary/80"
-                    >
-                      <span class="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
-                      {highlight}
-                    </li>
-                  ))}
-                </ul>
-              )
           }
 
           {
