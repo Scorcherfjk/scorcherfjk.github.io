@@ -7,8 +7,11 @@
     "startDate": "2019-10",
     "endDate": "2020-09",
     "current": false,
-    "summary": "Sent machine learning models for recommendation systems and forecasting into production as inference APIs on Google Cloud, building the web applications, analytics instrumentation and management dashboards that consumed them.",
+    "summary": "Delivered click-to-call experiences for Telefónica and put machine learning models for recommendation and forecasting into production on Google Cloud, building the web applications and analytics that consumed them.",
     "highlights": [
+      "Ran click-to-call (C2C) design reviews with Telefónica, validated the designs presented by the client, applied the updates and deployed them through FTP.",
+      "Loaded C2C experiences dynamically through Google Tag Manager and coordinated deployment windows and publication times directly with the client.",
+      "Delivered directly to production at a cadence of roughly one to two new C2C experiences per week.",
       "Trained machine learning models for recommendation systems and forecasting, building the pipelines in Python and R.",
       "Packaged those models as inference services on Cloud Run behind REST APIs, so web clients could consume predictions directly.",
       "Implemented Google Tag Manager tagging across web properties and a native Swift mobile application, standardizing analytics instrumentation and event collection.",
@@ -22,6 +25,7 @@
       "R",
       "Node.js",
       "Vue.js",
+      "Google Tag Manager",
       "Google Marketing Platform",
       "Google Cloud Platform",
       "GCP"
@@ -101,12 +105,21 @@
     "startDate": "2020-09",
     "endDate": "2021-03",
     "current": false,
-    "summary": "Implemented analytics solutions and cloud-based integrations, and developed web experiences focused on analytics and user behavior tracking.",
+    "summary": "Owned the Telefónica click-to-call solution with greater responsibility, turning each new experience into a reusable design variant instead of a one-off build.",
     "highlights": [
-      "Implemented analytics solutions and cloud-based integrations using GCP and Node.js.",
-      "Developed and modified web solutions focused on analytics and user behavior tracking."
+      "Owned the Telefónica click-to-call (C2C) solution, running design reviews with the client, applying updates and coordinating deployment windows and publication times.",
+      "Deployed C2C updates through FTP with dynamic loading through Google Tag Manager, working directly on production.",
+      "Refactored C2C delivery into a parameterized facade with design variants, so each new experience only required swapping the variant and class names in the dynamically loaded JavaScript.",
+      "Reduced the effort per release from a one-off implementation to a variant change, keeping the same deployment flow.",
+      "Continued analytics instrumentation and cloud integrations on GCP with Node.js."
     ],
-    "stack": ["Node.js", "GCP", "Vue.js"]
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Vue.js",
+      "GCP",
+      "Google Tag Manager"
+    ]
   },
   {
     "id": "sapia-ai-specialist",
@@ -163,14 +176,24 @@
     "startDate": "2018-09",
     "endDate": "2019-08",
     "current": false,
-    "summary": "Designed and developed Learning Management System (LMS) projects for universities.",
+    "summary": "Delivered web platforms and Moodle virtual classrooms for universities, primarily the five faculties of La Molina National Agrarian University, working on-site from requirements discovery through deployment on the university's servers.",
     "highlights": [
-      "Planned, designed and developed Learning Management System (LMS) projects for universities including La Molina National Agrarian University, National Engineering University, and José Faustino Sánchez Carrión National University.",
-      "Created data models with form integration.",
-      "Prepared technical documentation of the work carried out.",
+      "Ran project presentations and weekly on-site requirements sessions with four new faculties at La Molina National Agrarian University, growing the engagement from one faculty to five.",
+      "Evolved the initial static landing pages into a PHP and MySQL platform with an administration panel where each faculty edited images, section content and titles.",
+      "Installed Moodle as the virtual classroom for the faculties and trained their professors to use it.",
+      "Coordinated deployment with the university's IT team on their own servers and wrote the technical documentation they needed to deploy and operate the platform.",
+      "Took the sites live as the official pages of the five faculties.",
+      "Consolidated the La Molina solution into a product that extended to National Engineering University and José Faustino Sánchez Carrión National University.",
+      "Extended the engagement into a sixth project for the extension and courses team, building a platform where they publish available courses, update prices and list their projects.",
       "Trained and advised users of the technological platform, and checked and controlled delivered product quality."
     ],
-    "stack": ["LMS", "Data Modeling", "Documentation"]
+    "stack": [
+      "PHP",
+      "MySQL",
+      "Moodle",
+      "Content Management",
+      "Technical Documentation"
+    ]
   },
   {
     "id": "stratebi-data-engineer",
@@ -197,19 +220,23 @@
     "startDate": "2018-07",
     "endDate": "2019-08",
     "current": false,
-    "summary": "Designed systems that connect to industrial control devices via web interfaces for data extraction and analysis.",
+    "summary": "Delivered a client and prospect management platform built with the customer's commercial team, alongside industrial IoT web systems, both running in the client's own infrastructure.",
     "highlights": [
+      "Proposed and delivered a client and prospect management platform in PHP and MySQL with Bootstrap, replacing the Excel file the commercial team used to track contacts as the team grew.",
+      "Deployed the platform on the client's own cPanel under a subdomain of their domain, with authentication and user management, and migrated the existing Excel records into MySQL.",
+      "Iterated the platform in phases with the commercial team, adding quotation status charts and visual alerts for follow-up states such as not yet contacted, quote pending, quote sent and awaiting response.",
+      "Delivered a product the commercial team adopted for day-to-day prospecting.",
       "Designed and developed web systems in Python with Flask, connecting IoT and industrial control devices (PLC, ControlLogix) to the web for data extraction, analysis and interaction with electronic systems.",
-      "Built a client management platform with Node.js and Express.js using server-side rendering and a Bootstrap front end.",
       "Built and adapted classes, modules and software components, reusing existing components.",
       "Provided support and services to third parties such as Goodyear and San Fernando."
     ],
     "stack": [
       "Python",
       "Flask",
-      "Node.js",
-      "Express.js",
+      "PHP",
+      "MySQL",
       "Bootstrap",
+      "cPanel",
       "PLC",
       "ControlLogix"
     ]
