@@ -1,5 +1,6 @@
 ---
 title: "Climbing Academy: a marketing site built to convert"
+image: "../../assets/heroes/climbing-academy.jpg"
 project: "climbing-academy"
 summary: "A complete marketing site concept for a climbing academy — homepage, membership plans, services, blog and contact — designed, built and deployed with a static-first Astro architecture."
 role: "Solo developer"

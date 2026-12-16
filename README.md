@@ -50,6 +50,30 @@ Every case study is a Markdown file whose **body** is rendered on
 `/case-studies/<slug>`. Use `##` headings and standard Markdown — styling is
 provided by `.md-body` in `src/styles/global.css`.
 
+Each case study also needs a cover image in its frontmatter, resolved by
+Astro's `image()` schema helper and shown as the hero background of the detail
+page and as the thumbnail on `/case-studies`:
+
+```yaml
+image: "../../assets/heroes/agitalo-suave.jpg"
+```
+
+### Hero images
+
+Page headers use `src/components/PageHeader.astro`, which paints an image
+behind a dark gradient (like a blog cover). Hero images live in
+`src/assets/heroes/`:
+
+- Top-level pages import their image from `src/assets/heroes/index.ts`
+  (`PAGE_HEROES.projects`, `.experience`, `.certifications`, `.about`,
+  `.caseStudies`). `home.jpg` is also the default when no `image` prop is
+  passed.
+- The home hero (`src/components/Hero.astro`) uses `home.jpg`.
+- Case studies use the image declared in their frontmatter.
+
+All photographs come from Unsplash under the Unsplash License — see
+[`CREDITS.md`](./CREDITS.md) for sources and how to swap them.
+
 ## Theme
 
 The palette (dark charcoal + gold, with a light variant) is defined with

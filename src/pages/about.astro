@@ -8,6 +8,7 @@ import EducationCard from "../components/EducationCard.astro";
 import CallToAction from "../components/CallToAction.astro";
 import { Icon } from "astro-icon/components";
 import { CV_URL, LANGUAGES, LINKEDIN_URL, LOCATION, SOCIAL_LINKS } from "../consts";
+import { PAGE_HEROES } from "../assets/heroes";
 
 const hobbies = (await getCollection("hobbies")).sort(
   (a, b) => Number(b.data.featured) - Number(a.data.featured),
@@ -33,6 +34,7 @@ const quickFacts = [
   description="Senior full-stack engineer across distributed systems, data and machine learning — plus the hobbies that sharpen the craft."
 >
   <PageHeader
+    image={PAGE_HEROES.about}
     eyebrow="About"
     title="More than a developer"
     description="I'm a senior full-stack engineer who believes the best engineers are curious people — and I practice that curiosity outside the editor too."

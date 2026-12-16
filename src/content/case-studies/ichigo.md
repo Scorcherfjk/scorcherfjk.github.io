@@ -1,5 +1,6 @@
 ---
 title: "Ichigo: an NLP assistant for Discord"
+image: "../../assets/heroes/ichigo.jpg"
 project: "ichigo"
 summary: "A full-stack AI assistant that automatically answers FAQ questions in Discord — planned and delivered end to end, from an intent-classification model to a FastAPI backend and the bot itself."
 role: "Full-stack developer & project lead"

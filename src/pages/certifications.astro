@@ -6,6 +6,7 @@ import SectionHeading from "../components/SectionHeading.astro";
 import CertificationCard from "../components/CertificationCard.astro";
 import CourseCard from "../components/CourseCard.astro";
 import CallToAction from "../components/CallToAction.astro";
+import { PAGE_HEROES } from "../assets/heroes";
 
 const certifications = (await getCollection("certifications")).sort((a, b) =>
   b.data.date.localeCompare(a.data.date),
@@ -33,6 +34,7 @@ const softSkills = courses.filter(
   description="Training and certifications I've earned — every certificate is available as a PDF."
 >
   <PageHeader
+    image={PAGE_HEROES.certifications}
     eyebrow="Credentials"
     title="Certifications"
     description="Certifications, courses and specializations I've completed — certificates open as PDFs and courses link to their credentials."

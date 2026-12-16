@@ -27,7 +27,10 @@ const certifications = defineCollection({
 
 const caseStudies = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/case-studies" }),
-  schema: caseStudySchema,
+  schema: ({ image }) =>
+    caseStudySchema.extend({
+      image: image(),
+    }),
 });
 
 const hobbies = defineCollection({

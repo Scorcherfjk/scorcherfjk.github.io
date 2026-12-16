@@ -4,6 +4,7 @@ import MainLayout from "../layouts/MainLayout.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ExperienceTimeline from "../components/ExperienceTimeline.astro";
 import CallToAction from "../components/CallToAction.astro";
+import { PAGE_HEROES } from "../assets/heroes";
 
 const experience = await getCollection("experience");
 ---
@@ -13,6 +14,7 @@ const experience = await getCollection("experience");
   description="My professional journey — the roles, companies and things I've been responsible for."
 >
   <PageHeader
+    image={PAGE_HEROES.experience}
     eyebrow="Career"
     title="Experience"
     description="A timeline of the roles I've held, the problems I've owned and the teams I've worked with — from teaching to full-stack development."

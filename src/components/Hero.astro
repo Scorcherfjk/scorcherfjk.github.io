@@ -1,39 +1,70 @@
 ---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
 import { Icon } from "astro-icon/components";
 import { CV_URL, LOCATION, ROLE, SOCIAL_LINKS } from "../consts";
+import { DEFAULT_HERO } from "../assets/heroes";
 
 interface Props {
   title: string;
   description: string;
+  image?: ImageMetadata;
 }
 
-const { title, description } = Astro.props;
+const { title, description, image = DEFAULT_HERO } = Astro.props;
 ---
 
-<section class="relative overflow-hidden border-b border-border">
+<section
+  class="relative isolate overflow-hidden border-b border-border bg-background text-primary dark:bg-gray-950 dark:text-white"
+>
+  <Image
+    src={image}
+    alt=""
+    class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+    width={1920}
+    height={800}
+    fit="cover"
+    quality={80}
+    loading="eager"
+    fetchpriority="high"
+  />
+  <!-- Light theme overlay: light wash over the photo -->
   <div
-    class="pointer-events-none absolute inset-0"
+    class="absolute inset-0 -z-10 bg-background/45 dark:hidden"
     aria-hidden="true"
   >
-    <div
-      class="absolute -top-40 left-1/2 h-96 w-[42rem] -translate-x-1/2 rounded-full bg-accent/10 blur-3xl"
-    />
+  </div>
+  <div
+    class="absolute inset-0 -z-10 bg-gradient-to-b from-background/95 via-background/85 to-background/55 sm:bg-gradient-to-r sm:from-background/95 sm:via-background/75 sm:to-background/30 dark:hidden"
+    aria-hidden="true"
+  >
+  </div>
+  <!-- Dark theme overlay: deep charcoal gradient -->
+  <div
+    class="absolute inset-0 -z-10 hidden bg-gray-950/45 dark:block"
+    aria-hidden="true"
+  >
+  </div>
+  <div
+    class="absolute inset-0 -z-10 hidden bg-gradient-to-b from-gray-950/95 via-gray-950/85 to-gray-950/55 sm:bg-gradient-to-r sm:from-gray-950/90 sm:via-gray-950/70 sm:to-gray-950/25 dark:block"
+    aria-hidden="true"
+  >
   </div>
 
   <div
     class="relative mx-auto grid max-w-6xl gap-14 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8 lg:py-28"
   >
     <div>
-      <p class="font-mono text-xs uppercase tracking-widest text-accent">
+      <p class="font-mono text-xs uppercase tracking-widest text-accent dark:text-amber-200">
         {LOCATION}
       </p>
-      <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-primary sm:text-6xl">
+      <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-primary sm:text-6xl dark:text-white">
         {title}
       </h1>
-      <p class="mt-3 text-xl font-medium text-accent-soft sm:text-2xl">
+      <p class="mt-3 text-xl font-medium text-accent sm:text-2xl dark:text-amber-200">
         {ROLE}
       </p>
-      <p class="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
+      <p class="mt-5 max-w-xl text-base leading-relaxed text-primary/80 sm:text-lg dark:text-gray-200">
         {description}
       </p>
 
@@ -47,14 +78,14 @@ const { title, description } = Astro.props;
         </a>
         <a
           href="/about"
-          class="inline-flex items-center gap-2 rounded-md border border-border bg-surface px-6 py-3 text-sm font-semibold text-primary transition hover:border-accent/60 hover:text-accent"
+          class="inline-flex items-center gap-2 rounded-md border border-border bg-surface/80 px-6 py-3 text-sm font-semibold text-primary backdrop-blur-sm transition hover:border-accent/60 hover:text-accent dark:border-white/20 dark:bg-white/10 dark:text-white dark:hover:border-amber-300/70 dark:hover:text-amber-200"
         >
           More about me
         </a>
         <a
           href={CV_URL}
           download
-          class="inline-flex items-center gap-2 rounded-md border border-border bg-surface px-6 py-3 text-sm font-semibold text-muted transition hover:border-accent/60 hover:text-accent"
+          class="inline-flex items-center gap-2 rounded-md border border-border bg-surface/80 px-6 py-3 text-sm font-semibold text-primary backdrop-blur-sm transition hover:border-accent/60 hover:text-accent dark:border-white/20 dark:bg-white/10 dark:text-white dark:hover:border-amber-300/70 dark:hover:text-amber-200"
         >
           <Icon name="download" class="size-4" />
           Download CV
@@ -70,7 +101,7 @@ const { title, description } = Astro.props;
                 rel="noreferrer"
                 target="_blank"
                 aria-label={link.label}
-                class="grid size-10 place-items-center rounded-md border border-border bg-surface text-muted transition hover:border-accent/60 hover:text-accent"
+                class="grid size-10 place-items-center rounded-md border border-border bg-surface/80 text-primary backdrop-blur-sm transition hover:border-accent/60 hover:text-accent dark:border-white/20 dark:bg-white/10 dark:text-gray-200 dark:hover:border-amber-300/70 dark:hover:text-amber-200"
               >
                 <Icon name={link.icon} class="size-4" />
               </a>
@@ -81,26 +112,25 @@ const { title, description } = Astro.props;
     </div>
 
     <div
-      class="hidden overflow-hidden rounded-lg border border-border bg-surface shadow-xl shadow-black/20 lg:block"
+      class="hidden overflow-hidden rounded-lg border border-border bg-surface/85 shadow-xl shadow-black/10 backdrop-blur-md lg:block dark:border-white/10 dark:bg-gray-950/70 dark:shadow-2xl dark:shadow-black/40"
       aria-hidden="true"
     >
-      <div class="flex items-center gap-1.5 border-b border-border px-4 py-3">
+      <div class="flex items-center gap-1.5 border-b border-border px-4 py-3 dark:border-white/10">
         <span class="size-3 rounded-full bg-red-500/70" />
         <span class="size-3 rounded-full bg-yellow-500/70" />
         <span class="size-3 rounded-full bg-green-500/70" />
-        <span class="ml-3 font-mono text-xs text-muted">developer.js</span>
+        <span class="ml-3 font-mono text-xs text-muted dark:text-gray-300">developer.js</span>
       </div>
-      <pre class="overflow-x-auto p-6 font-mono text-sm leading-7">
-<code><span class="text-fuchsia-400">const</span> <span class="text-primary">developer</span> <span class="text-muted">=</span> <span class="text-fuchsia-400">&#123;</span>
-  <span class="text-cyan-400">name</span><span class="text-muted">:</span> <span class="text-lime-400">"Francisco J. De Freitas"</span><span class="text-muted">,</span>
-  <span class="text-cyan-400">role</span><span class="text-muted">:</span> <span class="text-lime-400">"Senior Full Stack Engineer"</span><span class="text-muted">,</span>
-  <span class="text-cyan-400">architecture</span><span class="text-muted">:</span> <span class="text-lime-400">"Event-Driven · Hexagonal"</span><span class="text-muted">,</span>
-  <span class="text-cyan-400">stack</span><span class="text-muted">:</span> <span class="text-fuchsia-400">[</span>
-    <span class="text-lime-400">"NestJS"</span><span class="text-muted">,</span> <span class="text-lime-400">"Node.js"</span><span class="text-muted">,</span> <span class="text-lime-400">"TypeScript"</span><span class="text-muted">,</span> <span class="text-lime-400">"React"</span><span class="text-muted">,</span>
-    <span class="text-lime-400">"AWS"</span><span class="text-muted">,</span> <span class="text-lime-400">"Kafka"</span><span class="text-muted">,</span> <span class="text-lime-400">"Python"</span><span class="text-muted">,</span> <span class="text-lime-400">"MongoDB"</span><span class="text-muted">,</span> <span class="text-lime-400">"Docker"</span><span class="text-muted">,</span>
-  <span class="text-fuchsia-400">]</span><span class="text-muted">,</span>
-  <span class="text-cyan-400">openToWork</span><span class="text-muted">:</span> <span class="text-lime-400">true</span><span class="text-muted">,</span>
-<span class="text-fuchsia-400">&#125;</span><span class="text-muted">;</span></code>
+      <pre class="overflow-x-auto p-6 font-mono text-sm leading-7"><code><span class="text-fuchsia-700 dark:text-fuchsia-400">const</span> <span class="text-primary dark:text-white">developer</span> <span class="text-muted dark:text-gray-400">=</span> <span class="text-fuchsia-700 dark:text-fuchsia-400">&#123;</span>
+  <span class="text-cyan-700 dark:text-cyan-300">name</span><span class="text-muted dark:text-gray-400">:</span> <span class="text-lime-700 dark:text-lime-300">"Francisco J. De Freitas"</span><span class="text-muted dark:text-gray-400">,</span>
+  <span class="text-cyan-700 dark:text-cyan-300">role</span><span class="text-muted dark:text-gray-400">:</span> <span class="text-lime-700 dark:text-lime-300">"Senior Full Stack Engineer"</span><span class="text-muted dark:text-gray-400">,</span>
+  <span class="text-cyan-700 dark:text-cyan-300">architecture</span><span class="text-muted dark:text-gray-400">:</span> <span class="text-lime-700 dark:text-lime-300">"Event-Driven · Hexagonal"</span><span class="text-muted dark:text-gray-400">,</span>
+  <span class="text-cyan-700 dark:text-cyan-300">stack</span><span class="text-muted dark:text-gray-400">:</span> <span class="text-fuchsia-700 dark:text-fuchsia-400">[</span>
+    <span class="text-lime-700 dark:text-lime-300">"NestJS"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"Node.js"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"TypeScript"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"React"</span><span class="text-muted dark:text-gray-400">,</span>
+    <span class="text-lime-700 dark:text-lime-300">"AWS"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"Kafka"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"Python"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"MongoDB"</span><span class="text-muted dark:text-gray-400">,</span> <span class="text-lime-700 dark:text-lime-300">"Docker"</span><span class="text-muted dark:text-gray-400">,</span>
+  <span class="text-fuchsia-700 dark:text-fuchsia-400">]</span><span class="text-muted dark:text-gray-400">,</span>
+  <span class="text-cyan-700 dark:text-cyan-300">openToWork</span><span class="text-muted dark:text-gray-400">:</span> <span class="text-lime-700 dark:text-lime-300">true</span><span class="text-muted dark:text-gray-400">,</span>
+<span class="text-fuchsia-700 dark:text-fuchsia-400">&#125;</span><span class="text-muted dark:text-gray-400">;</span></code>
       </pre>
     </div>
   </div>

@@ -1,34 +1,90 @@
 ---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { DEFAULT_HERO } from "../assets/heroes";
+
 interface Props {
   eyebrow?: string;
   title: string;
   description?: string;
+  image?: ImageMetadata;
+  imageAlt?: string;
+  size?: "compact" | "tall";
 }
 
-const { eyebrow, title, description } = Astro.props;
+const {
+  eyebrow,
+  title,
+  description,
+  image = DEFAULT_HERO,
+  imageAlt = "",
+  size = "compact",
+} = Astro.props;
 ---
 
-<section class="border-b border-border bg-surface">
-  <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-    {
-      eyebrow && (
-        <p class="font-mono text-xs font-semibold uppercase tracking-widest text-accent">
-          {eyebrow}
-        </p>
-      )
-    }
-    <h1
-      class="mt-3 text-4xl font-bold tracking-tight text-primary sm:text-5xl"
-    >
-      {title}
-    </h1>
-    {
-      description && (
-        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          {description}
-        </p>
-      )
-    }
-    <slot />
+<section
+  class="relative isolate overflow-hidden border-b border-border bg-background text-primary dark:bg-gray-950 dark:text-white"
+>
+  <Image
+    src={image}
+    alt={imageAlt}
+    class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+    width={1920}
+    height={800}
+    fit="cover"
+    quality={80}
+    loading="eager"
+    fetchpriority="high"
+  />
+  <!-- Light theme overlay: light wash over the photo -->
+  <div
+    class="absolute inset-0 -z-10 bg-background/45 dark:hidden"
+    aria-hidden="true"
+  >
+  </div>
+  <div
+    class="absolute inset-0 -z-10 bg-gradient-to-b from-background/95 via-background/85 to-background/50 sm:bg-gradient-to-r sm:from-background/95 sm:via-background/75 sm:to-background/30 dark:hidden"
+    aria-hidden="true"
+  >
+  </div>
+  <!-- Dark theme overlay: deep charcoal gradient -->
+  <div
+    class="absolute inset-0 -z-10 hidden bg-gray-950/50 dark:block"
+    aria-hidden="true"
+  >
+  </div>
+  <div
+    class="absolute inset-0 -z-10 hidden bg-gradient-to-b from-gray-950/95 via-gray-950/85 to-gray-950/50 sm:bg-gradient-to-r sm:from-gray-950/95 sm:via-gray-950/75 sm:to-gray-950/30 dark:block"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div
+    class:list={[
+      "relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8",
+      size === "tall" ? "py-20 lg:py-28" : "py-14 lg:py-20",
+    ]}
+  >
+    <div class="max-w-3xl">
+      <slot name="breadcrumbs" />
+      {
+        eyebrow && (
+          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-accent dark:text-amber-200">
+            {eyebrow}
+          </p>
+        )
+      }
+      <h1 class="mt-3 text-4xl font-bold tracking-tight text-primary sm:text-5xl dark:text-white">
+        {title}
+      </h1>
+      {
+        description && (
+          <p class="mt-5 max-w-2xl text-lg leading-relaxed text-primary/80 dark:text-gray-200">
+            {description}
+          </p>
+        )
+      }
+      <slot />
+    </div>
   </div>
 </section>

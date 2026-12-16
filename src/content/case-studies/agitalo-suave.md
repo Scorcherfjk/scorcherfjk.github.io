@@ -1,5 +1,6 @@
 ---
 title: "Agítalo Suave: a bartending blog built to grow"
+image: "../../assets/heroes/agitalo-suave.jpg"
 project: "agitalo-suave"
 summary: "A bartending blog I designed, built and grow end to end — brand, Astro site, headless CMS and content strategy."
 role: "Solo developer, designer & content creator"

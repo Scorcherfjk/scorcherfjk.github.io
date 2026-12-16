@@ -2,7 +2,6 @@
 import { getCollection, render } from "astro:content";
 import MainLayout from "../../layouts/MainLayout.astro";
 import PageHeader from "../../components/PageHeader.astro";
-import Badge from "../../components/Badge.astro";
 import CallToAction from "../../components/CallToAction.astro";
 import { Icon } from "astro-icon/components";
 
@@ -28,17 +27,48 @@ const meta = [
 ].filter((item) => item.value);
 ---
 
-<MainLayout title={data.title} description={data.summary}>
+<MainLayout title={data.title} description={data.summary} imageUrl={data.image.src}>
   <PageHeader
     eyebrow="Case study"
     title={data.title}
     description={data.summary}
+    image={data.image}
+    size="tall"
   >
+    <nav slot="breadcrumbs" aria-label="Breadcrumb" class="mb-6">
+      <ol class="flex flex-wrap items-center gap-1.5 text-sm text-muted dark:text-amber-100/80">
+        <li>
+          <a
+            href="/"
+            class="transition hover:text-primary dark:hover:text-white"
+          >
+            Home
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li>
+          <a
+            href="/case-studies"
+            class="transition hover:text-primary dark:hover:text-white"
+          >
+            Case studies
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li>
+          <span class="text-primary dark:text-white/90" aria-current="page">
+            {data.title}
+          </span>
+        </li>
+      </ol>
+    </nav>
+
     <div class="mt-6 flex flex-wrap items-center gap-4">
       {
         meta.map((item) => (
-          <span class="font-mono text-xs text-muted">
-            <span class="text-accent">{item.label}:</span> {item.value}
+          <span class="font-mono text-xs text-muted dark:text-gray-200">
+            <span class="text-accent dark:text-amber-200">{item.label}:</span>{" "}
+            {item.value}
           </span>
         ))
       }
@@ -46,7 +76,9 @@ const meta = [
     <ul class="mt-5 flex flex-wrap gap-2">
       {data.stack.map((tech) => (
         <li>
-          <Badge text={tech} />
+          <span class="inline-flex items-center rounded-full border border-border bg-surface/80 px-2.5 py-0.5 font-mono text-xs text-primary backdrop-blur-sm dark:border-white/20 dark:bg-white/10 dark:text-gray-100">
+            {tech}
+          </span>
         </li>
       ))}
     </ul>
